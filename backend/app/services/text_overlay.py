@@ -62,6 +62,9 @@ FONT_CHOICES: tuple[tuple[str, str], ...] = (
     ("poppins", "Rounded geometric: friendly and casual"),
     ("spacegrotesk", "Technical grotesque: product and tech"),
     ("playfairdisplay", "High contrast serif: heritage and luxury"),
+    ("geist", "Precise neutral sans: software and product"),
+    ("geistmono", "Monospaced: IDs, hashes, code"),
+    ("manrope", "Open geometric sans: calm, readable body text"),
     ("notosansdevanagari", "Hindi and other Devanagari text, with Latin"),
 )
 

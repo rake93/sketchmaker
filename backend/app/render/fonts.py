@@ -10,6 +10,9 @@ Families and the weights they cover:
 * Anton (400, a heavy condensed face)          fonts/anton       captions
 * Bebas Neue (400, condensed caps)             fonts/bebas
 * Noto Sans Devanagari (variable 100 to 900)   fonts/devanagari  Hindi and fallback
+* Geist (variable 100 to 900)                  fonts/geist
+* Geist Mono (variable 100 to 900)             fonts/geistmono
+* Manrope (variable 200 to 800)                fonts/manrope
 
 Unknown family names fall back to Inter. Text containing Devanagari switches
 to Noto Sans Devanagari automatically (it also covers Latin), so mixed Hindi
@@ -65,6 +68,9 @@ FAMILIES: dict[str, Family] = {
     "bebasneue": Family("Bebas Neue", statics={400: "bebas/BebasNeue-Regular.ttf"}),
     # Code cards in motion graphics (product explainers).
     "jetbrainsmono": Family("JetBrains Mono", variable="jetbrainsmono/JetBrainsMono-Variable.ttf", wmin=100, wmax=800),
+    "geist": Family("Geist", variable="geist/Geist-Variable.ttf", wmin=100, wmax=900),
+    "geistmono": Family("Geist Mono", variable="geistmono/GeistMono-Variable.ttf", wmin=100, wmax=900),
+    "manrope": Family("Manrope", variable="manrope/Manrope-Variable.ttf", wmin=200, wmax=800),
     "notosansdevanagari": Family(
         "Noto Sans Devanagari",
         variable="devanagari/NotoSansDevanagari-Variable.ttf",

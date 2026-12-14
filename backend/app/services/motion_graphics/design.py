@@ -429,7 +429,8 @@ STYLE_IDS = tuple(STYLES)
 DEFAULT_STYLE = "swiss_grid"
 
 # Fonts a brand kit may pick (bundled, OFL). Keys are app.render.fonts families.
-BRAND_FONTS = ("Inter", "Poppins", "Bricolage Grotesque", "Space Grotesk", "Playfair Display", "Anton", "Bebas Neue")
+BRAND_FONTS = ("Inter", "Poppins", "Bricolage Grotesque", "Space Grotesk", "Playfair Display", "Anton", "Bebas Neue",
+               "Geist", "Geist Mono", "Manrope")
 
 
 def style_catalog() -> list[dict]:
@@ -511,7 +512,7 @@ def apply_brand(style: Style, brand: Optional[dict]) -> Style:
 def _weight_for(family: str, wanted: int) -> int:
     ranges = {"Inter": (100, 900), "Poppins": (500, 800), "Bricolage Grotesque": (200, 800),
               "Space Grotesk": (300, 700), "Playfair Display": (400, 900), "Anton": (400, 400),
-              "Bebas Neue": (400, 400)}
+              "Bebas Neue": (400, 400), "Geist": (100, 900), "Geist Mono": (100, 900), "Manrope": (200, 800)}
     lo, hi = ranges.get(family, (400, 900))
     return max(lo, min(hi, wanted))
 
